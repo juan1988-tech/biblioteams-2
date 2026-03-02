@@ -83,6 +83,12 @@ https://github.com/juan1988-tech/biblioteams-backend
 
 [Ver el Sistema de diseño](/.github/documentación.md) 
 
+### Encuesta con Mapa de Calor (CX Research)
+
+Para evaluar el flujo de búsqueda de libros en el catálogo digital, se utiliza **Microsoft Clarity** como herramienta gratuita de mapas de calor y grabación de sesiones.
+
+[Ver la documentación de la encuesta de mapa de calor](/.github/encuesta-mapa-de-calor.md)
+
 ### ¿Cómo descargar y usar este proyecto?
 
 Para usar este proyecto tienes que seguir los siguientes pasos
